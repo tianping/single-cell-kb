@@ -41,6 +41,7 @@
 ### 七、重要论文与综述 (`07-papers/`)
 - **综述合集**：技术综述、方法比较、最佳实践
 - **新方法论文**：新算法、新工具、benchmark 研究
+- [220 多篇论文报告了「不可能存在的蛋白质」：细胞系缺基因却有 Western blot 条带（Nature 新闻 / BioArt）](07-papers/2026-11-23-phantom-proteins-cell-lines-western-blot.md) — Sholto David 在 20 种常用细胞系上查到 221 篇论文 230 处「幽灵蛋白」：MCF-7 的 caspase-3（49 篇）、Jurkat 的 BAX（47 篇）、PC-3 的 STAT3（35 篇）；原因可能是细胞系错认或污染、抗体不特异、论文工厂、细胞系遗传漂变；已至少 5 篇撤稿、3 篇更正、4 篇关注声明；启示：条带不等于蛋白，用 DepMap/Cellosaurus 和测序数据核对细胞系身份 (2026-11-23)
 
 ### 八、资源与教程 (`08-resources/`)
 - **公开数据集**：PBMC、Tabula Sapiens、Human Cell Atlas、10x 官方数据
@@ -53,6 +54,7 @@
 
 | 分类 | 笔记 | 日期 | 标签 |
 |------|------|------|------|
+| 07-papers | [220 多篇论文报告了「不可能存在的蛋白质」：细胞系缺基因却有 Western blot 条带（Nature 新闻 / BioArt）](07-papers/2026-11-23-phantom-proteins-cell-lines-western-blot.md) | 2026-11-23 | research-integrity, cell-lines, western-blot, antibody, mcf-7, contamination |
 | 01-rnaseq | [差异表达分析](01-rnaseq/differential-expression.md) | 2026-08-19 | rnaseq, differential-expression, seurat, pseudobulk, deseq2, mast |
 | 01-rnaseq | [质控与预处理](01-rnaseq/preprocessing.md) | 2026-08-19 | rnaseq, preprocessing, qc, seurat, harmony |
 | 01-rnaseq | [降维、聚类与细胞注释](01-rnaseq/clustering.md) | 2026-08-19 | rnaseq, clustering, annotation, monocle3, celltypist |

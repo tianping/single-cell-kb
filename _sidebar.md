@@ -27,6 +27,7 @@
 * [重要论文与综述](07-papers/)
   * [综述合集](07-papers/reviews.md)
   * [新方法论文](07-papers/methods.md)
+  * [220 多篇论文报告了「不可能存在的蛋白质」：细胞系缺基因却有 Western blot 条带（Nature 新闻 / BioArt）](07-papers/2026-11-23-phantom-proteins-cell-lines-western-blot.md)
   * [Virtual Biotech：Science 多智能体药物研发框架 8G 显卡复现 + GHIST 病理组学番外](07-papers/2026-09-29-virtual-biotech-multagent-science-drug-discovery-repro.md)
 * [资源与教程](08-resources/)
   * [公开数据集](08-resources/datasets.md)
