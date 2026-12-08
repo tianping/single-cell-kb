@@ -33,4 +33,5 @@
   * [公开数据集](08-resources/datasets.md)
   * [教程合集](08-resources/tutorials.md)
   * [课程与工作坊](08-resources/courses.md)
+  * [华大系创业版图：诺禾、贝瑞、吉因加、碳云、微基因、零一生命（郴新 IVD原料观察）](08-resources/2026-12-08-bgi-alumni-genomics-startups.md)
 * [待整理](inbox/)

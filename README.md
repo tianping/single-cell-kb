@@ -47,6 +47,7 @@
 - **公开数据集**：PBMC、Tabula Sapiens、Human Cell Atlas、10x 官方数据
 - **教程合集**：官方教程、社区教程、工作坊材料
 - **课程与工作坊**：Satija Lab、Theis Lab、Linnarsson Lab 等
+- [华大系创业版图：诺禾、贝瑞、吉因加、碳云、微基因、零一生命（郴新 IVD原料观察）](08-resources/2026-12-08-bgi-alumni-genomics-startups.md) — 测序行业背景：华大 1999 创立，2014–15 年核心人才出走潮（「华小/华创」）；诺禾（李瑞强，科研测序，2021 科创板）、贝瑞（高扬，NIPT，2017 借壳）、吉因加（易鑫，肿瘤 NGS/MRD）、碳云（王俊/李英睿，生命大数据+AI）、微基因（陈钢，消费级）、零一生命（王晓凯，微生态）；规律：不换行业、在熟悉环节做细分 (2026-12-08)
 
 ---
 
@@ -75,7 +76,7 @@
 | 06-tools | [Loupe Browser](06-tools/loupe.md) | 2026-08-19 | tools, visualization, loupe, 10x |
 | 06-tools | [云平台](06-tools/cloud-platforms.md) | 2026-08-19 | tools, cloud, terra, dnanexus, sevenbridges |
 | 07-papers | [Virtual Biotech：Science 多智能体药物研发框架 8G 显卡复现 + GHIST 病理组学番外](07-papers/2026-09-29-virtual-biotech-multagent-science-drug-discovery-repro.md) | 2026-09-29 | multiagent, drug-discovery, science, virtual-biotech, ghist, spatial-transcriptomics, tau |
-| 08-resources | *(暂无)* | — | — |
+| 08-resources | [华大系创业版图：诺禾、贝瑞、吉因加、碳云、微基因、零一生命（郴新 IVD原料观察）](08-resources/2026-12-08-bgi-alumni-genomics-startups.md) | 2026-12-08 | industry, bgi, novogene, berry-genomics, geneplus, icarbonx, nipt, sequencing-service |
 
 > 新增笔记时，请同步更新此表。
 
