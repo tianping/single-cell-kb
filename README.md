@@ -33,6 +33,7 @@
 - [**Clonotype 分析**](05-vdj/clonotype-analysis.md)：克隆扩增、V/J 基因使用、SHM 分析、抗原特异性推断
 
 ### 六、通用工具横评 (`06-tools/`)
+- [PANBIOTA：AI 智能体两周重写的计算生物学工具链，能试但先别用于正式结果（动脉图灵 + 仓库文档核对）](06-tools/2026-12-28-panbiota-meridian-ai-built-compbio-stack.md) — MERIDIAN 降维近邻保留 0.364（其他最高 0.324），130 万细胞 5.5 秒；原文拿 CPU 版 UMAP 比速度；差异丰度旧版受测序深度影响误判 27.4%，新版自称改善；无同行评议、版本几天一变；附工具对照表、三项必做检查和安装命令 (2026-12-28)
 - [**Seurat (R)**](06-tools/seurat.md)：v5 新特性、WNN、空间转录组支持
 - [**Scanpy (Python)**](06-tools/scanpy.md)：AnnData 生态、scVI 集成、大规模数据
 - [**Loupe Browser**](06-tools/loupe.md)：可视化交互、无代码探索
@@ -55,6 +56,7 @@
 
 | 分类 | 笔记 | 日期 | 标签 |
 |------|------|------|------|
+| 06-tools | [PANBIOTA：AI 智能体两周重写的计算生物学工具链，能试但先别用于正式结果（动脉图灵 + 仓库文档核对）](06-tools/2026-12-28-panbiota-meridian-ai-built-compbio-stack.md) | 2026-12-28 | scrna, umap, clustering, differential-abundance, ai-agent, benchmark |
 | 07-papers | [220 多篇论文报告了「不可能存在的蛋白质」：细胞系缺基因却有 Western blot 条带（Nature 新闻 / BioArt）](07-papers/2026-11-23-phantom-proteins-cell-lines-western-blot.md) | 2026-11-23 | research-integrity, cell-lines, western-blot, antibody, mcf-7, contamination |
 | 01-rnaseq | [差异表达分析](01-rnaseq/differential-expression.md) | 2026-08-19 | rnaseq, differential-expression, seurat, pseudobulk, deseq2, mast |
 | 01-rnaseq | [质控与预处理](01-rnaseq/preprocessing.md) | 2026-08-19 | rnaseq, preprocessing, qc, seurat, harmony |

@@ -24,6 +24,7 @@
   * [Scanpy](06-tools/scanpy.md)
   * [Loupe Browser](06-tools/loupe.md)
   * [云平台](06-tools/cloud-platforms.md)
+  * [PANBIOTA：AI 智能体两周重写的计算生物学工具链，能试但先别用于正式结果（动脉图灵 + 仓库文档核对）](06-tools/2026-12-28-panbiota-meridian-ai-built-compbio-stack.md)
 * [重要论文与综述](07-papers/)
   * [综述合集](07-papers/reviews.md)
   * [新方法论文](07-papers/methods.md)
